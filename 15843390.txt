@@ -1,0 +1,23 @@
+//Nombre: Carmen Andrades
+//Cédula: 15843390
+
+//Buscador_de_puesto_de_estacionamiento
+
+{
+    var [5][4]int estacionamiento;
+    read (estacionamiento)
+    var int fila;
+    read (fila)
+    var int columna;
+    read (columna)
+    var int no_valido= -1; //no son validas
+    {
+     if(0≤fila<5and0≤columna<4)
+       print(estacionamiento[fila][columnma]); //si las coordenadas son validas imprimi 0=disponible 1= ocupado 
+     }
+     else
+     {
+       print(no_valido) //si encuentra esta valor significa no validas las coordenadas
+     }
+
+} 
